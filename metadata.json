@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS Mark VII - Stark OS",
+  "description": "Sistema de inteligência artificial Jarvis com interface holográfica de realidade aumentada, busca em tempo real, controle IoT por NLP, análise preditiva, criptografia quântica e aprendizado por reforço.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
